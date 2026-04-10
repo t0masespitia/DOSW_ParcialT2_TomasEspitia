@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: dosw_parcial_db
+    environment:
+      POSTGRES_DB: dosw_db
+      POSTGRES_USER: dosw_user
+      POSTGRES_PASSWORD: dosw_pass
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
